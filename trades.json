@@ -3898,6 +3898,17 @@
    "status": "manual",
    "reason": "MEXC does not let the bot open this contract from its server's region (you can, from Pakistan)",
    "time": 1795820410170
+  },
+  "INDA:1795996800000": {
+   "key": "INDA:1795996800000",
+   "coin": "INDA",
+   "symbol": "INDA_USDT",
+   "kind": "stock",
+   "name": "INDA USDT (INDA, stock breakout)",
+   "day": 1795996800000,
+   "status": "manual",
+   "reason": "even at this contract's maximum 20X the order would be below its minimum of about $5.34",
+   "time": 1796079611353
   }
  },
  "flags": {
