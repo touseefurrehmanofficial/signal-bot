@@ -2126,7 +2126,7 @@
    "kind": "dip",
    "name": "XLE USDT (XLE, stock dip)",
    "day": 1793750400000,
-   "status": "open",
+   "status": "closed",
    "time": 1793896493305,
    "leverage": 20,
    "vol": 1.0,
@@ -2140,10 +2140,13 @@
    ],
    "position_id": 1533428983,
    "entry": 63.99,
-   "last_hold": 1.0,
+   "last_hold": 0.0,
    "split": false,
    "tp_switch_tried": true,
-   "dip_exit": "exited"
+   "dip_exit": "exited",
+   "pnl": -0.0073,
+   "closed": 1796160581225,
+   "result": "exit"
   },
   "dip:OXY:1793750400000": {
    "key": "dip:OXY:1793750400000",
