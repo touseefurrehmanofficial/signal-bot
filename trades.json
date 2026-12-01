@@ -3935,6 +3935,26 @@
    "status": "manual",
    "reason": "MEXC does not let the bot open this contract from its server's region (you can, from Pakistan)",
    "time": 1796079616009
+  },
+  "dip:MDT:1796083200000": {
+   "key": "dip:MDT:1796083200000",
+   "coin": "MDT",
+   "symbol": "MDTSTOCK_USDT",
+   "kind": "dip",
+   "name": "MDTSTOCK USDT (MDT, stock dip)",
+   "day": 1796083200000,
+   "status": "opening",
+   "time": 1796166002209,
+   "leverage": 20,
+   "vol": 14.0,
+   "sl": 84.953,
+   "tp1": null,
+   "tp2": null,
+   "entry_signal": 93.11,
+   "intel": {
+    "at": 1796166002,
+    "ok": false
+   }
   }
  },
  "flags": {
