@@ -3968,6 +3968,17 @@
    "status": "manual",
    "reason": "MEXC does not let the bot open this contract from its server's region (you can, from Pakistan)",
    "time": 1796166007650
+  },
+  "TSLA:1796083200000": {
+   "key": "TSLA:1796083200000",
+   "coin": "TSLA",
+   "symbol": "TESLA_USDT",
+   "kind": "stock",
+   "name": "TESLA USDT (TSLA, stock breakout)",
+   "day": 1796083200000,
+   "status": "manual",
+   "reason": "MEXC does not let the bot open this contract from its server's region (you can, from Pakistan)",
+   "time": 1796166009438
   }
  },
  "flags": {
